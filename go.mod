@@ -3,11 +3,11 @@ module github.com/veerendra2/gpio-pwm-fanctl
 go 1.27.1
 
 require (
-	github.com/alecthomas/kong v1.16.1
-	github.com/onsi/ginkgo/v2 v2.33.1
+	github.com/alecthomas/kong v1.17.0
+	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 	github.com/stianeikeland/go-rpio/v4 v4.6.0
-	github.com/veerendra2/gopackages v1.2.3
+	github.com/veerendra2/gopackages v1.2.4
 )
 
 require (
@@ -20,7 +20,7 @@ require (
 	golang.org/x/mod v0.36.0 // indirect
 	golang.org/x/net v0.56.0 // indirect
 	golang.org/x/sync v0.21.0 // indirect
-	golang.org/x/sys v0.46.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.38.0 // indirect
 	golang.org/x/tools v0.45.0 // indirect
 )
